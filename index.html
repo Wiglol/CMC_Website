@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CMC - Computer Main Centre | Local Automation Console for Windows</title>
+    <meta name="description" content="CMC is a Windows-first local automation console for safe file operations, backups, searching, macros, and offline AI assistance. Built for power users who want speed without breaking things.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-prompt">CMC</span><span class="logo-cursor">></span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#git">Git</a></li>
+                <li><a href="#macros">Macros</a></li>
+                <li><a href="#webcreate">Web Create</a></li>
+                <li><a href="#safety">Safety</a></li>
+                <li><a href="#ai">AI</a></li>
+                <li><a href="#install">Get Started</a></li>
+                <li><a href="https://github.com/Wiglol/Computer_Main_Centre_Public" target="_blank" rel="noopener">GitHub</a></li>
+            </ul>
+            <a href="#install" class="btn btn-primary">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    <span>v1.0 Available Now</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </h1>
+                <p class="hero-subtitle">
+                    The Windows terminal that actually cares about your data.
+                    Local automation console with safe file operations, Git helpers,
+                    macros, and offline AI assistance.
+                </p>
+                <div class="hero-actions">
+                    <a href="#install" class="btn btn-primary btn-large">
+                        <span class="btn-icon">↓</span>
+                        Clone or Download
+                    </a>
+                    <a href="#git" class="btn btn-secondary btn-large">
+                        See Git Features
+                    </a>
+                </div>
+                <div class="hero-meta">
+                    <span class="meta-item">
+                        <span class="meta-icon">⚡</span>
+                        Python 3.10+ Required
+                    </span>
+                    <span class="meta-item">
+                        <span class="meta-icon">🔒</span>
+                        Fully Offline Capable
+                    </span>
+                    <span class="meta-item">
+                        <span class="meta-icon">✓</span>
+                        Open Source
+                    </span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="terminal-title">CMC Console</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-status">
+                            <span class="status-label">Local command console</span>
+                            <span class="status-flags">Batch: OFF | SSL: ON | Dry-Run: OFF</span>
+                            <span class="status-hint">Explore commands with 'help'</span>
+                            <span class="status-java">Java: 21 (Active)</span>
+                            <span class="status-ai">AI: qwen2.5:7b-instruct (Ready)</span>
+                            <span class="status-update">CMC: Up to date</span>
+                        </div>
+                        <div class="terminal-prompt">
+                            <span class="prompt-path">CMC>C:\Users\Desktop\CMC></span>
+                            <span class="prompt-cursor">|</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Git Section - Prominent -->
+    <section id="git" class="git-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">GitHub Publishing</span>
+                <h2 class="section-title">Git Without the Headache</h2>
+                <p class="section-subtitle">
+                    Stop wrestling with git commands. CMC simplifies the entire GitHub workflow
+                    into a few intuitive commands. Push code in seconds, not minutes.
+                </p>
+            </div>
+            <div class="git-content">
+                <div class="git-commands">
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git upload</span>
+                            <span class="git-command-desc">Create & push new repo</span>
+                        </div>
+                        <p class="git-command-detail">Initializes a new GitHub repo from your current folder, commits everything, and opens it in your browser. One command.</p>
+                    </div>
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git update</span>
+                            <span class="git-command-desc">Push changes instantly</span>
+                        </div>
+                        <p class="git-command-detail">Commits all changes and pushes to your linked repository. Remembers your settings—no need to re-enter anything.</p>
+                    </div>
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git update "msg"</span>
+                            <span class="git-command-desc">Custom commit message</span>
+                        </div>
+                        <p class="git-command-detail">Commit and push with your own message. The quotes preserve your message exactly as you type it.</p>
+                    </div>
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git update owner/repo</span>
+                            <span class="git-command-desc">Push to different repo</span>
+                        </div>
+                        <p class="git-command-detail">Push to any repository. Great for GitHub Classroom assignments or moving code between projects.</p>
+                    </div>
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git download owner/repo</span>
+                            <span class="git-command-desc">Clone without git</span>
+                        </div>
+                        <p class="git-command-detail">Download any public repository without needing git installed. Perfect for quick experiments.</p>
+                    </div>
+                    <div class="git-command-card">
+                        <div class="git-command-header">
+                            <span class="git-command-name">git link owner/repo</span>
+                            <span class="git-command-desc">Link to existing repo</span>
+                        </div>
+                        <p class="git-command-detail">Connect your local folder to an existing GitHub repository. Required for GitHub Classroom.</p>
+                    </div>
+                </div>
+                <div class="git-demo">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">Git Upload Demo</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\MyProject></span>
+                                <span class="cmd">git upload</span>
+                            </div>
+                            <div class="terminal-output success">
+                                ✓ Initialized empty GitHub repository<br>
+                                ✓ Added 24 files<br>
+                                ✓ Committed: "Initial commit"<br>
+                                ✓ Pushed to: github.com/yourname/MyProject<br>
+                                ✓ Opening in browser...
+                            </div>
+                            <div class="terminal-line prompt-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\MyProject></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">Git Update Demo</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\MyProject></span>
+                                <span class="cmd">git update "Added new feature"</span>
+                            </div>
+                            <div class="terminal-output success">
+                                ✓ Changed files: 3<br>
+                                ✓ Commit: "Added new feature"<br>
+                                ✓ Pushed to: github.com/yourname/MyProject
+                            </div>
+                            <div class="terminal-line prompt-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\MyProject></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="git-advanced">
+                <h3>Advanced Git Tools</h3>
+                <div class="git-advanced-grid">
+                    <div class="git-advanced-item">
+                        <code>git status</code>
+                        <span>Quick status check</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git force upload</code>
+                        <span>Fix & force push</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git debug upload</code>
+                        <span>Auto-fix common issues</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git doctor</code>
+                        <span>Diagnose problems</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git repo delete</code>
+                        <span>Delete GitHub repo</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git log</code>
+                        <span>View commit history</span>
+                    </div>
+                    <div class="git-advanced-item">
+                        <code>git repo list</code>
+                        <span>List all your repos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Macros Section - Expanded -->
+    <section id="macros" class="macros-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Automation</span>
+                <h2 class="section-title">Macros: Command Chains That Do More</h2>
+                <p class="section-subtitle">
+                    Macros aren't just shortcuts—they're powerful command chains that execute sequentially,
+                    passing data between steps. Build complex workflows with variables, conditions, and dynamic values.
+                </p>
+            </div>
+            <div class="macros-content">
+                <div class="macros-explainer">
+                    <div class="macro-concept">
+                        <h3>How Macros Work</h3>
+                        <p>Each step in a macro passes its output to the next step. Use variables like <code>%DATE%</code>, <code>%NOW%</code>, and <code>%HOME%</code> for dynamic automation.</p>
+                        <div class="macro-flow">
+                            <div class="macro-step">
+                                <span class="step-num">1</span>
+                                <span class="step-cmd">backup</span>
+                            </div>
+                            <span class="flow-arrow">→</span>
+                            <div class="macro-step">
+                                <span class="step-num">2</span>
+                                <span class="step-cmd">zip</span>
+                            </div>
+                            <span class="flow-arrow">→</span>
+                            <div class="macro-step">
+                                <span class="step-num">3</span>
+                                <span class="step-cmd">upload</span>
+                            </div>
+                            <span class="flow-arrow">→</span>
+                            <div class="macro-step">
+                                <span class="step-num">4</span>
+                                <span class="step-cmd">notify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="macro-examples">
+                    <h3>Real-World Macro Examples</h3>
+                    <div class="macro-tabs">
+                        <button class="macro-tab active" data-tab="nightly">Nightly Shutdown</button>
+                        <button class="macro-tab" data-tab="scaffold">Project Scaffold</button>
+                        <button class="macro-tab" data-tab="sort">Sort Downloads</button>
+                    </div>
+                    <div class="macro-panel active" id="nightly">
+                        <div class="macro-definition">
+                            <code>macro add nightly-shutdown = cleanup-temp → git-backup-all → shutdown /s /t 0</code>
+                        </div>
+                        <p class="macro-desc">Runs every night at a scheduled time. Cleans temp files, pushes all git repos, then shuts down the PC.</p>
+                        <div class="macro-vars">
+                            <span class="var-tag">%DATE%</span>
+                            <span class="var-tag">%TIME%</span>
+                        </div>
+                    </div>
+                    <div class="macro-panel" id="scaffold">
+                        <div class="macro-definition">
+                            <code>macro add new-project = mkdir %ARG1% → cd %ARG1% → npm init -y → code .</code>
+                        </div>
+                        <p class="macro-desc">Scaffold a new Node.js project instantly. Pass the project name as an argument andCMC sets up everything.</p>
+                        <div class="macro-vars">
+                            <span class="var-tag">%ARG1%</span>
+                            <span class="var-tag">%HOME%</span>
+                        </div>
+                    </div>
+                    <div class="macro-panel" id="sort">
+                        <div class="macro-definition">
+                            <code>macro add sort-downloads = move *.jpg → /Pictures → move *.pdf → /Docs → move *.zip → /Downloads/Sorted</code>
+                        </div>
+                        <p class="macro-desc">Keep your Downloads folder organized. Move files to their proper folders with wildcard patterns.</p>
+                        <div class="macro-vars">
+                            <span class="var-tag">*.jpg</span>
+                            <span class="var-tag">*.pdf</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="macros-terminal">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="terminal-title">Creating a Macro</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">
+                            <span class="prompt">CMC>C:\Users\Desktop\CMC></span>
+                            <span class="cmd">macro add deploy = backup '%HOME%\Projects\MyApp' '%HOME%\Backups' → git update "Auto-backup %DATE%"</span>
+                        </div>
+                        <div class="terminal-output success">
+                            ✓ Macro 'deploy' created successfully<br>
+                            ✓ Steps: backup → git update<br>
+                            ✓ Variables: %HOME%, %DATE%
+                        </div>
+                        <div class="terminal-line">
+                            <span class="prompt">CMC>C:\Users\Desktop\CMC></span>
+                            <span class="cmd">macro run deploy</span>
+                        </div>
+                        <div class="terminal-output">
+                            → Executing: backup 'C:\Users\You\Projects\MyApp' 'C:\Users\You\Backups'<br>
+                            ✓ Created: MyApp_2026-02-15.zip<br>
+                            → Executing: git update "Auto-backup 2026-02-15"<br>
+                            ✓ Committed and pushed to github.com/you/MyApp
+                        </div>
+                        <div class="terminal-line prompt-line">
+                            <span class="prompt">CMC>C:\Users\Desktop\CMC></span>
+                            <span class="cursor">|</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Web Create Section - Updated -->
+    <section id="webcreate" class="webcreate-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Project Setup</span>
+                <h2 class="section-title">Web Create: Full-Stack Project Wizard</h2>
+                <p class="section-subtitle">
+                    Need a new web project? Run <code>webcreate</code> and CMC walks you through
+                    setting up frontend and backend with your chosen stack. It handles all the scaffolding, dependencies, and folder structure automatically.
+                </p>
+            </div>
+            <div class="webcreate-content">
+                <div class="webcreate-features">
+                    <div class="webcreate-feature">
+                        <div class="webcreate-icon">🎯</div>
+                        <div class="webcreate-text">
+                            <h4>Interactive Wizard</h4>
+                            <p>Run <code>webcreate</code> and answer simple prompts. Choose your project name, location, frontend, and backend. CMC handles the rest.</p>
+                        </div>
+                    </div>
+                    <div class="webcreate-feature">
+                        <div class="webcreate-icon">⚛️</div>
+                        <div class="webcreate-text">
+                            <h4>Frontend Options</h4>
+                            <p>Choose from <strong>vanilla</strong>, <strong>React</strong>, <strong>Vue</strong>, or <strong>Svelte</strong>. Each comes pre-configured with Vite for fast development.</p>
+                        </div>
+                    </div>
+                    <div class="webcreate-feature">
+                        <div class="webcreate-icon">🐍</div>
+                        <div class="webcreate-text">
+                            <h4>Backend Options</h4>
+                            <p>Select <strong>Express</strong> (Node.js), <strong>Flask</strong>, or <strong>FastAPI</strong> (Python). CMC sets up the server with proper virtual environments.</p>
+                        </div>
+                    </div>
+                    <div class="webcreate-feature">
+                        <div class="webcreate-icon">📁</div>
+                        <div class="webcreate-text">
+                            <h4>Auto-Folder Structure</h4>
+                            <p>CMC creates a clean folder structure: <code>client/</code> for frontend, <code>server/</code> for backend, plus a <code>start_app.bat</code> launcher.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="webcreate-demo">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">webcreate Wizard Demo</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\USER\Desktop\CMC></span>
+                                <span class="cmd">webcreate</span>
+                            </div>
+                            <div class="terminal-output wizard">
+CMC Web Create Wizard
+------------------------------------------------------------
+Project name [My Web App]: <span class="wizard-input">test</span>
+Target folder [C:\Users\USER\Desktop\CMC\test]:
+Choose frontend (none/vanilla/react/vue/svelte) [vanilla]: <span class="wizard-input">vue</span>
+Choose backend (none/express/flask/fastapi) [none]: <span class="wizard-input">flask</span>
+------------------------------------------------------------
+Summary:
+  Project:  test
+  Folder:   C:\Users\USER\Desktop\CMC\test
+  Frontend: vue
+  Backend:  flask
+------------------------------------------------------------
+Proceed and generate project structure? [Y/n]: <span class="wizard-input">y</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="generated-structure">
+                        <h4>Generated Folder Structure</h4>
+                        <div class="folder-tree">
+                            <div class="folder-line folder"><span class="folder-icon">📁</span> test/</div>
+                            <div class="folder-line indent-1 folder"><span class="folder-icon">📁</span> client/ <span class="folder-desc">(Vue frontend)</span></div>
+                            <div class="folder-line indent-1 folder"><span class="folder-icon">📁</span> server/ <span class="folder-desc">(Flask backend)</span></div>
+                            <div class="folder-line indent-1 file"><span class="file-icon">📄</span> README.md</div>
+                            <div class="folder-line indent-1 file"><span class="file-icon">📄</span> start_app.bat</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Everything You Need, Nothing You Don't</h2>
+                <p class="section-subtitle">
+                    A consolidated command environment that replaces dozens of separate tools.
+                    No cloud accounts. No subscriptions. Just power when you need it.
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📁</div>
+                    <h3 class="feature-title">File Operations</h3>
+                    <p class="feature-desc">
+                        Create, read, move, delete, zip, and unzip with simple commands.
+                        Built-in preview shows exactly what will happen before execution.
+                    </p>
+                    <div class="feature-code">
+                        <code>copy 'C:\source' to 'C:\dest'</code>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 class="feature-title">Fast Search</h3>
+                    <p class="feature-desc">
+                        Index your drives for instant fuzzy file search.
+                        Find anything across your entire system in milliseconds.
+                    </p>
+                    <div class="feature-code">
+                        <code>/qfind "project file"</code>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔙</div>
+                    <h3 class="feature-title">Backups</h3>
+                    <p class="feature-desc">
+                        Create timestamped backups with one command.
+                        Never lose work again with automatic dating.
+                    </p>
+                    <div class="feature-code">
+                        <code>backup 'folder' 'dest'</code>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💾</div>
+                    <h3 class="feature-title">Disk Space</h3>
+                    <p class="feature-desc">
+                        Analyze disk usage and find space hogs.
+                        Get AI-powered cleanup suggestions safely.
+                    </p>
+                    <div class="feature-code">
+                        <code>space 'C:\' depth 3</code>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="feature-title">Git Helpers</h3>
+                    <p class="feature-desc">
+                        Push to GitHub, pull updates, and manage repos.
+                        List all your repos including organizations and classrooms.
+                    </p>
+                    <div class="feature-code">
+                        <code>git upload | git update</code>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">Local AI</h3>
+                    <p class="feature-desc">
+                        AI-powered assistance powered by Ollama.
+                        Everything runs locally—no cloud, complete privacy.
+                    </p>
+                    <div class="feature-code">
+                        <code>ai explain this code</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety" class="safety">
+        <div class="container">
+            <div class="safety-content">
+                <div class="safety-text">
+                    <span class="section-tag">Safety First</span>
+                    <h2 class="section-title">Execute with Confidence</h2>
+                    <p class="section-subtitle">
+                        CMC is built for power users who need speed—but also need safeguards.
+                        Every potentially destructive operation includes preview and confirmation steps.
+                    </p>
+                    <ul class="safety-list">
+                        <li class="safety-item">
+                            <div class="safety-icon">👁️</div>
+                            <div class="safety-info">
+                                <h4>Dry-Run Mode</h4>
+                                <p>See exactly what a command will do before it runs. No surprises.</p>
+                            </div>
+                        </li>
+                        <li class="safety-item">
+                            <div class="safety-icon">⚠️</div>
+                            <div class="safety-info">
+                                <h4>Confirmation Prompts</h4>
+                                <p>Destructive actions always ask for confirmation unless batch mode is enabled.</p>
+                            </div>
+                        </li>
+                        <li class="safety-item">
+                            <div class="safety-icon">↩️</div>
+                            <div class="safety-info">
+                                <h4>Undo Support</h4>
+                                <p>Move and rename operations can be undone immediately after execution.</p>
+                            </div>
+                        </li>
+                        <li class="safety-item">
+                            <div class="safety-icon">📋</div>
+                            <div class="safety-info">
+                                <h4>Operation Log</h4>
+                                <p>Every action is logged. Review your history anytime with the log command.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="safety-demo">
+                    <div class="terminal-window terminal-dark">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">Safe Execution Demo</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop></span>
+                                <span class="cmd">delete 'important_file.txt'</span>
+                            </div>
+                            <div class="terminal-output warning">
+                                ⚠️  This will permanently delete: important_file.txt
+                            </div>
+                            <div class="terminal-output info">
+                                Enable dry-run to preview: dry-run on
+                            </div>
+                            <div class="terminal-line prompt-line">
+                                <span class="prompt">CMC>C:\Users\Desktop></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="terminal-window terminal-dark">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">Dry-Run Mode</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop></span>
+                                <span class="cmd">dry-run on</span>
+                            </div>
+                            <div class="terminal-output success">
+                                ✓ Dry-Run Mode: ON (no changes will be made)
+                            </div>
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop></span>
+                                <span class="cmd">delete 'old_folder'</span>
+                            </div>
+                            <div class="terminal-output preview">
+                                📋 DRY-RUN PREVIEW:<br>
+                                → Would delete: C:\Users\Desktop\old_folder<br>
+                                → Would remove 12 items (est. 45MB)
+                            </div>
+                            <div class="terminal-line prompt-line">
+                                <span class="prompt">CMC>C:\Users\Desktop></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Section -->
+    <section id="ai" class="ai-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Offline AI</span>
+                <h2 class="section-title">Your Local AI Assistant</h2>
+                <p class="section-subtitle">
+                    CMC includes a built-in AI powered by Ollama. It runs entirely on your machine,
+                    understands CMC commands, and helps you automate workflows—without sending data to the cloud.
+                </p>
+            </div>
+            <div class="ai-content">
+                <div class="ai-features">
+                    <div class="ai-feature">
+                        <span class="ai-feature-icon">🔒</span>
+                        <div class="ai-feature-text">
+                            <h4>100% Offline</h4>
+                            <p>All AI processing happens locally. Your files and commands never leave your machine.</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature">
+                        <span class="ai-feature-icon">🎯</span>
+                        <div class="ai-feature-text">
+                            <h4>CMC Command Expert</h4>
+                            <p>The AI knows every CMC command and generates valid syntax with proper path handling.</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature">
+                        <span class="ai-feature-icon">🔗</span>
+                        <div class="ai-feature-text">
+                            <h4>Macro & Automation Builder</h4>
+                            <p>Describe what you want in plain English and let the AI create the command chains.</p>
+                        </div>
+                    </div>
+                    <div class="ai-feature">
+                        <span class="ai-feature-icon">🛡️</span>
+                        <div class="ai-feature-text">
+                            <h4>Safety Aware</h4>
+                            <p>The AI respects your safety modes and warns before potentially destructive operations.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-demo">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="terminal-title">CMC AI Assistant</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\CMC></span>
+                                <span class="cmd">ai create a macro that backs up my project</span>
+                            </div>
+                            <div class="terminal-output ai-response">
+                                <span class="ai-label">AI:</span>
+                                <p>Here's a backup macro that creates a timestamped zip of your project folder:</p>
+                                <pre><code>macro add backup = backup '%HOME%\Projects\MyProject' '%HOME%\Backups'</code></pre>
+                                <p>This will:</p>
+                                <ul>
+                                    <li>Create a timestamped zip: MyProject_2026-02-15_14-30-00.zip</li>
+                                    <li>Save to your Backups folder</li>
+                                    <li>Use the current date/time for easy organization</li>
+                                </ul>
+                            </div>
+                            <div class="terminal-line prompt-line">
+                                <span class="prompt">CMC>C:\Users\Desktop\CMC></span>
+                                <span class="cursor">|</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Install Section -->
+    <section id="install" class="install">
+        <div class="container">
+            <div class="install-content">
+                <div class="install-text">
+                    <span class="section-tag">Get Started</span>
+                    <h2 class="section-title">Ready to Try CMC?</h2>
+                    <p class="section-subtitle">
+                        Clone the repository to get automatic updates, or download the ZIP for a quick snapshot.
+                        Either way, you'll be up and running in minutes.
+                    </p>
+
+                    <div class="install-method">
+                        <h3><span class="method-icon">✓</span> Recommended: Clone with Git</h3>
+                        <p class="method-desc">Clone the repository to receive automatic update notifications directly in CMC.</p>
+                        <div class="install-code">
+                            <code>git clone https://github.com/Wiglol/Computer_Main_Centre_Public.git</code>
+                            <button class="copy-btn" onclick="navigator.clipboard.writeText('git clone https://github.com/Wiglol/Computer_Main_Centre_Public.git')">Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="install-method">
+                        <h3><span class="method-icon">⬇</span> Alternative: Download ZIP</h3>
+                        <p class="method-desc">Download and extract. Works fine but you won't get automatic updates.</p>
+                        <div class="install-buttons-inline">
+                            <a href="https://github.com/Wiglol/Computer_Main_Centre_Public/archive/refs/heads/main.zip" class="btn btn-secondary">
+                                Download .zip
+                            </a>
+                            <a href="https://github.com/Wiglol/Computer_Main_Centre_Public" class="btn btn-secondary" target="_blank">
+                                View on GitHub
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="install-steps-compact">
+                        <h4>After cloning/downloading:</h4>
+                        <ol>
+                            <li>Install Python 3.10+ from python.org (check "Add to PATH")</li>
+                            <li>Run <code>CMC_AI_Ollama_Setup.cmd</code> for AI features (optional)</li>
+                            <li>Double-click <code>Start_CMC.vbs</code> to launch</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="install-action">
+                    <div class="install-card">
+                        <div class="install-card-header">
+                            <span class="install-icon">⚡</span>
+                            <h3>Quick Requirements</h3>
+                        </div>
+                        <ul class="install-requirements">
+                            <li>✓ Windows 10 or Windows 11</li>
+                            <li>✓ Python 3.10 or higher</li>
+                            <li>✓ Git for Windows (recommended)</li>
+                            <li>✓ Ollama (optional, for AI)</li>
+                        </ul>
+                        <div class="install-note">
+                            <p><strong>Why clone?</strong></p>
+                            <p>Clone to get automatic update notifications in CMC. Download ZIP if you just want to try it out.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-prompt">CMC</span><span class="logo-cursor">></span>
+                    </a>
+                    <p class="footer-tagline">
+                        Local automation console for Windows power users.
+                        Safe, fast, and fully offline.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <ul>
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#git">Git Helpers</a></li>
+                            <li><a href="#macros">Macros</a></li>
+                            <li><a href="#webcreate">Web Create</a></li>
+                            <li><a href="#safety">Safety</a></li>
+                            <li><a href="#ai">AI Assistant</a></li>
+                            <li><a href="#install">Get Started</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <ul>
+                            <li><a href="https://github.com/Wiglol/Computer_Main_Centre_Public" target="_blank">GitHub</a></li>
+                            <li><a href="https://github.com/Wiglol/Computer_Main_Centre_Public/issues" target="_blank">Report Issues</a></li>
+                            <li><a href="#">Command Reference</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="https://github.com/Wiglol/Computer_Main_Centre_Public/blob/main/LICENSE" target="_blank">MIT License</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CMC - Computer Main Centre. Open source under MIT license.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+
+<script>
+/**
+ * Iframe 元素高亮注入脚本
+ * 需要在目标网站中引入此脚本来支持跨域 iframe 高亮功能
+ *
+ * 使用方法：
+ * 1. 将此脚本添加到目标网站的 HTML 中
+ * 2. 或通过浏览器扩展、用户脚本等方式注入
+ */
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
